@@ -1,0 +1,52 @@
+/* GLOBAL */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #0d0f16;
+    color: white;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: flex-start; /* letakkan nama di kiri */
+    align-items: center;
+    padding: 20px 40px;
+    background: transparent; /* supaya menyatu dengan background */
+    position: absolute; /* menempel di atas konten */
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 999; /* agar berada di atas konten */
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: #ff9500;
+}
+
+/* MAIN CONTENT */
+main {
+    padding-top: 60px; /* beri jarak supaya konten tidak menabrak navbar */
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    padding: 20px;
+    color: #bbb;
+    margin-top: 50px;
+    border-top: 1px solid #222;
+    font-size: 14px;
+}
+
+/* Garis oranye khusus halaman hobby */
+.navbar-hobby-line {
+    width: 100%;
+    height: 3px;
+    background-color: #ff9500;
+    margin-top: 0;
+}
+

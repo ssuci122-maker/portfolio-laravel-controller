@@ -637,4 +637,17 @@ header, .navbar, .nav-menu {
   z-index: 9999 !important;
 }
 
+/* Hilangkan jarak default hanya untuk halaman portfolio */
+body.portfolio-page main {
+    padding-top: 0 !important;
+    margin-top: 0 !important;
+}
+
+/* Pastikan hero dan section pertama benar-benar menempel ke atas */
+body.portfolio-page .hero,
+body.portfolio-page .portfolio-container {
+    padding-top: 0 !important;
+    margin-top: 0 !important;
+}
+
 
