@@ -16,9 +16,9 @@
 
 <!-- Header Navigation -->
 <header>
-    <a href="/welcome">Home</a>
-    <a href="/portfolio">Portfolio</a>
-    <a href="/journey">Journey</a>
+    <a href="{{ route('welcome') }}">Home</a>
+    <a href="{{ route('portfolio') }}">Portfolio</a>
+    <a href="{{ route('journey') }}">Journey</a>
 </header>
 
 <!-- Main Content -->

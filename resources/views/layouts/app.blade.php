@@ -11,26 +11,23 @@
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
-    <!-- Layout CSS -->
+    <!-- Base Layout CSS -->
     <link rel="stylesheet" href="{{ asset('css/layout.css') }}">
 
-    <!-- Welcome CSS -->
-    @if (Request::is('welcome'))
+    <!-- Page CSS Based on Route Name -->
+    @if (Route::is('welcome'))
         <link rel="stylesheet" href="{{ asset('css/welcome.css') }}">
     @endif
 
-    <!-- Portfolio CSS -->
-    @if (Request::is('portfolio'))
+    @if (Route::is('portfolio'))
         <link rel="stylesheet" href="{{ asset('css/portfolio.css') }}">
     @endif
 
-    <!-- Hobby CSS -->
-    @if (Request::is('hobby'))
+    @if (Route::is('hobby'))
         <link rel="stylesheet" href="{{ asset('css/hobby.css') }}">
     @endif
 
-    <!-- Journey CSS -->
-    @if (Request::is('journey'))
+    @if (Route::is('journey'))
         <link rel="stylesheet" href="{{ asset('css/journey.css') }}">
     @endif
 </head>

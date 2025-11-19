@@ -1,12 +1,8 @@
-<?php
+<?php 
 
-use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\PageController;
 
-// Redirect dari "/" ke "/welcome"
-Route::redirect('/', '/welcome');
-
-// Halaman
-Route::view('/welcome', 'welcome')->name('welcome');
-Route::view('/portfolio', 'portfolio')->name('portfolio');
-Route::view('/hobby', 'hobby')->name('hobby');
-Route::view('/journey', 'journey')->name('journey');
+Route::get('/', [PageController::class, 'welcome'])->name('welcome');
+Route::get('/portfolio', [PageController::class, 'portfolio'])->name('portfolio');
+Route::get('/hobby', [PageController::class, 'hobby'])->name('hobby');
+Route::get('/journey', [PageController::class, 'journey'])->name('journey');

@@ -39,10 +39,7 @@
             <div class="timeline-date">2019</div>
             <div class="timeline-content">
                 <h3>Mulai Belajar Teknologi</h3>
-                <p>
-                    Pertama kali mengenal dunia teknologi dan mulai belajar komputer dasar.
-                    Dari sinilah perjalanan dimulai.
-                </p>
+                <p>Pertama kali mengenal dunia teknologi dan mulai belajar komputer dasar. Dari sinilah perjalanan dimulai.</p>
             </div>
         </div>
 
@@ -52,10 +49,7 @@
             <div class="timeline-date">2020</div>
             <div class="timeline-content">
                 <h3>Membuat Proyek Pertama</h3>
-                <p>
-                    Membuat proyek kecil seperti website sederhana, desain UI/UX dasar,
-                    dan mulai mempelajari HTML & CSS.
-                </p>
+                <p>Membuat website sederhana, desain UI/UX dasar, dan belajar HTML & CSS.</p>
             </div>
         </div>
 
@@ -65,10 +59,7 @@
             <div class="timeline-date">2021</div>
             <div class="timeline-content">
                 <h3>Belajar Pemrograman Lebih Serius</h3>
-                <p>
-                    Mulai mendalami JavaScript, PHP, dan memahami dasar-dasar logic program.
-                    Termasuk mengikuti kelas dan bootcamp.
-                </p>
+                <p>Mendalami JavaScript, PHP, dan mengikuti beberapa kelas & bootcamp.</p>
             </div>
         </div>
 
@@ -78,10 +69,7 @@
             <div class="timeline-date">2022</div>
             <div class="timeline-content">
                 <h3>Masuk Dunia Framework</h3>
-                <p>
-                    Mempelajari Laravel dan mulai membuat aplikasi CRUD, autentikasi,
-                    serta proyek berbasis database.
-                </p>
+                <p>Mempelajari Laravel dan membangun aplikasi CRUD serta autentikasi.</p>
             </div>
         </div>
 
@@ -91,10 +79,7 @@
             <div class="timeline-date">2023</div>
             <div class="timeline-content">
                 <h3>Proyek Besar & Kolaborasi</h3>
-                <p>
-                    Berkolaborasi dalam proyek kelompok, menggunakan GitHub,
-                    dan menerapkan version control.
-                </p>
+                <p>Berkolaborasi menggunakan GitHub dan menerapkan version control.</p>
             </div>
         </div>
 
@@ -104,10 +89,7 @@
             <div class="timeline-date">2024</div>
             <div class="timeline-content">
                 <h3>Tingkat Lanjut & Pengembangan Diri</h3>
-                <p>
-                    Fokus meningkatkan skill backend dan frontend, serta mengembangkan
-                    portofolio pribadi yang lebih profesional.
-                </p>
+                <p>Meningkatkan skill frontend & backend, serta membuat portofolio profesional.</p>
             </div>
         </div>
 
@@ -117,10 +99,7 @@
             <div class="timeline-date">2025</div>
             <div class="timeline-content">
                 <h3>Masih Terus Belajar 🚀</h3>
-                <p>
-                    Tetap belajar teknologi baru, membuka peluang baru,
-                    dan memperluas pengalaman di dunia pengembangan.
-                </p>
+                <p>Belajar teknologi baru, membuka peluang baru, dan memperluas pengalaman.</p>
             </div>
         </div>
 
@@ -131,6 +110,7 @@
         <h2>📊 Journey in Numbers</h2>
 
         <div class="stats-grid">
+
             <div class="stat-item">
                 <div class="stat-number">5+</div>
                 <div class="stat-label">Years Learning</div>
@@ -150,6 +130,7 @@
                 <div class="stat-number">∞</div>
                 <div class="stat-label">Lines of Code</div>
             </div>
+
         </div>
     </div>
 
@@ -158,8 +139,8 @@
         <h3>💫 What's Next?</h3>
         <p>
             Perjalanan ini masih panjang dan aku excited dengan apa yang akan datang!
-            Setiap hari adalah kesempatan untuk belajar sesuatu yang baru, meet amazing people,
-            dan create something meaningful. Thank you for being part of my journey! 💛
+            Setiap hari adalah kesempatan untuk belajar sesuatu yang baru, bertemu orang hebat,
+            dan menciptakan sesuatu yang bermakna. Terima kasih sudah menjadi bagian dari perjalananku! 💛
         </p>
     </div>
 

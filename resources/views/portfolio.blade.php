@@ -20,7 +20,7 @@
                         Passionate about technology, system development, and digital innovation.
                     </p>
 
-                    <a href="assets/CV-SuciRamadhani.pdf" download target="_blank" class="btn-primary">
+                    <a href="{{ asset('assets/CV-SuciRamadhani.pdf') }}" download target="_blank" class="btn-primary">
                         Download CV
                     </a>
 
